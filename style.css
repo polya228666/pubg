@@ -1,5 +1,5 @@
 body {
-    background-color: #e6ba6e;
+    background-color: #fbceb1;
     font-family: "Stalinist One", sans-serif;
     font-weight: 400;
     font-style: normal;
@@ -32,7 +32,7 @@ nav li:hover{
 
  }
 img {
-    max-width: 30%;
+    max-width: 50%;
     height: auto;
 }
 #gallery{
@@ -76,10 +76,9 @@ nav ul{
     align-items: center;
 }
 #opo{
-    position: sticky;
     top: 0;
     z-index: 10;
-    background: #b58f55;
+    background: #cd9575;
 }
 .grid_item{
     padding: 20px;
