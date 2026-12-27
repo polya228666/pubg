@@ -1,0 +1,110 @@
+body {
+    background: #b58f55;
+  font-family: "Stalinist One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+p {line-height: 1.5;
+    front-size: 20px;
+}
+h1{
+color:#241f18;
+text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    text-align: center;
+    background: #9e683f;
+}
+nav li{
+    font-weight: 900;
+    color: #241f18;
+}
+nav a{
+    text-decoration: none;
+    scroll-behavior: smooth;
+
+}
+nav li:hover{
+     color: #754b2a;
+     font-size: 20px;
+     background:#9c7c4c;
+
+ }
+img {
+    max-width: 30%;
+    height: auto;
+}
+#gallery{
+    text-align: center;
+}
+input:focus {
+     outline:5px solid #876633;
+     background: #b58f55;
+ }
+textarea:focus {
+     outline:5px solid #876633;
+     background: #b58f55;
+}
+*{
+    box-sizing: border-box;
+}
+
+.info_block{
+
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 2px solid #876633;
+}
+body{
+    margin: 0px;
+}
+#opo{
+    padding: 32px 20px;
+}
+main{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+#opo{
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #b58f55;
+}
+.grid_item{
+    padding: 20px;
+    border: 2 px solid #241f18;
+    background-color: #9e683f;
+}
+.grid_list{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+@media (max-width:800px) {
+    .grid_list{
+        grid-template-columns: 1fr;}
+    nav ul{
+        gap: 10px;}
+    main{
+        padding: 16px;}
+    .info_block{
+        padding: 18px;}
+    }
+.grid_item{
+    transition: background-color #876633;
+}
+.grid_item:hover{
+    background-color: #754b2a;
+    border: 2px solid #241f18;
+}
